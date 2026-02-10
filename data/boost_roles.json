@@ -1,0 +1,7 @@
+{
+  "_comentario": "IDs de roles de Discord para los boosts de stats",
+  "_instrucciones": "Reemplaza estos IDs con los IDs reales de tus roles en Discord",
+  "boost_normal_role_id": "REEMPLAZAR_CON_ID_DE_ROL",
+  "boost_plus_role_id": "REEMPLAZAR_CON_ID_DE_ROL",
+  "_notas": "Para obtener el ID de un rol: Activa Modo Desarrollador en Discord > Click derecho en el rol > Copiar ID"
+}
